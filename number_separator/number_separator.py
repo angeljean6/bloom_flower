@@ -17,3 +17,6 @@ class NumberClassifier:
                     even_file.write(f"{number}\n")
                 else:
                     odd_file.write(f"{number}\n")
+
+            print(f"Classification complete. Check {even_filename} and {odd_filename}.")
+            
