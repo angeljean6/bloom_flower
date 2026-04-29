@@ -8,3 +8,12 @@ class NumberClassifier:
             with open(self.source_file, 'r') as input_file, \
                     open(even_filename, 'w') as even_file, \
                     open(odd_filename, 'w') as odd_file:
+
+        for line in input_file:
+            clean_line = line.strip()
+            if clean_line:
+                number = int(clean_line)
+                if number % 2 == 0:
+                    even_file.write(f"{number}\n")
+                else:
+                    odd_file.write(f"{number}\n")
